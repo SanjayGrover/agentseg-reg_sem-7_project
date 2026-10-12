@@ -1,0 +1,16 @@
+# Fallback for pip-only environments. Conda + environment.yml is recommended
+# because nnU-Net and torch have CUDA-version-sensitive pinned dependencies.
+torch>=2.1
+torchvision
+nnunetv2
+SimpleITK
+nibabel
+monai
+scikit-image
+scipy
+numpy
+pandas
+matplotlib
+tqdm
+python-dotenv
+anthropic

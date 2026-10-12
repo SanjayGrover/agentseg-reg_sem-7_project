@@ -1,0 +1,212 @@
+{
+  "patient_id": "Patient-002",
+  "n_visits": 6,
+  "visits": [
+    {
+      "visit_id": "week-000",
+      "week": 0,
+      "is_baseline": true,
+      "steps": {
+        "triage": {
+          "status": "ok",
+          "message": "All 4 modalities present for Patient-002_week-000 (resolved paths). (Quality scoring not implemented yet \u2014 Phase 2.)",
+          "metrics": {
+            "quality_score": 1.0
+          },
+          "artifacts": {}
+        },
+        "registration": {
+          "status": "ok",
+          "message": "Patient-002_week-000: no follow-up scan provided \u2014 registration skipped (single-timepoint case).",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "segmentation": {
+          "status": "failed",
+          "message": "segmentation: no trained model wired in yet. Train the baseline (scripts/train_baseline.sh) first, then implement inference here.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "verification": {
+          "status": "ok",
+          "message": "Patient-002_week-000: verification is a stub \u2014 no real plausibility checks implemented yet (Phase 4).",
+          "metrics": {},
+          "artifacts": {}
+        }
+      }
+    },
+    {
+      "visit_id": "week-003",
+      "week": 3,
+      "is_baseline": false,
+      "steps": {
+        "triage": {
+          "status": "ok",
+          "message": "All 4 modalities present for Patient-002_week-003 (resolved paths). (Quality scoring not implemented yet \u2014 Phase 2.)",
+          "metrics": {
+            "quality_score": 1.0
+          },
+          "artifacts": {}
+        },
+        "registration": {
+          "status": "failed",
+          "message": "Patient-002_week-003: follow-up scan provided but registration backbone is not implemented yet \u2014 Phase 3.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "segmentation": {
+          "status": "failed",
+          "message": "segmentation: no trained model wired in yet. Train the baseline (scripts/train_baseline.sh) first, then implement inference here.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "verification": {
+          "status": "flagged",
+          "message": "Patient-002_week-003: registration failed upstream \u2014 flagging for retry (placeholder logic; not a real plausibility check yet).",
+          "metrics": {},
+          "artifacts": {}
+        }
+      }
+    },
+    {
+      "visit_id": "week-021",
+      "week": 21,
+      "is_baseline": false,
+      "steps": {
+        "triage": {
+          "status": "ok",
+          "message": "All 4 modalities present for Patient-002_week-021 (resolved paths). (Quality scoring not implemented yet \u2014 Phase 2.)",
+          "metrics": {
+            "quality_score": 1.0
+          },
+          "artifacts": {}
+        },
+        "registration": {
+          "status": "failed",
+          "message": "Patient-002_week-021: follow-up scan provided but registration backbone is not implemented yet \u2014 Phase 3.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "segmentation": {
+          "status": "failed",
+          "message": "segmentation: no trained model wired in yet. Train the baseline (scripts/train_baseline.sh) first, then implement inference here.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "verification": {
+          "status": "flagged",
+          "message": "Patient-002_week-021: registration failed upstream \u2014 flagging for retry (placeholder logic; not a real plausibility check yet).",
+          "metrics": {},
+          "artifacts": {}
+        }
+      }
+    },
+    {
+      "visit_id": "week-037",
+      "week": 37,
+      "is_baseline": false,
+      "steps": {
+        "triage": {
+          "status": "ok",
+          "message": "All 4 modalities present for Patient-002_week-037 (resolved paths). (Quality scoring not implemented yet \u2014 Phase 2.)",
+          "metrics": {
+            "quality_score": 1.0
+          },
+          "artifacts": {}
+        },
+        "registration": {
+          "status": "failed",
+          "message": "Patient-002_week-037: follow-up scan provided but registration backbone is not implemented yet \u2014 Phase 3.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "segmentation": {
+          "status": "failed",
+          "message": "segmentation: no trained model wired in yet. Train the baseline (scripts/train_baseline.sh) first, then implement inference here.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "verification": {
+          "status": "flagged",
+          "message": "Patient-002_week-037: registration failed upstream \u2014 flagging for retry (placeholder logic; not a real plausibility check yet).",
+          "metrics": {},
+          "artifacts": {}
+        }
+      }
+    },
+    {
+      "visit_id": "week-040-2",
+      "week": 40,
+      "is_baseline": false,
+      "steps": {
+        "triage": {
+          "status": "ok",
+          "message": "All 4 modalities present for Patient-002_week-040-2 (resolved paths). (Quality scoring not implemented yet \u2014 Phase 2.)",
+          "metrics": {
+            "quality_score": 1.0
+          },
+          "artifacts": {}
+        },
+        "registration": {
+          "status": "failed",
+          "message": "Patient-002_week-040-2: follow-up scan provided but registration backbone is not implemented yet \u2014 Phase 3.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "segmentation": {
+          "status": "failed",
+          "message": "segmentation: no trained model wired in yet. Train the baseline (scripts/train_baseline.sh) first, then implement inference here.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "verification": {
+          "status": "flagged",
+          "message": "Patient-002_week-040-2: registration failed upstream \u2014 flagging for retry (placeholder logic; not a real plausibility check yet).",
+          "metrics": {},
+          "artifacts": {}
+        }
+      }
+    },
+    {
+      "visit_id": "week-047",
+      "week": 47,
+      "is_baseline": false,
+      "steps": {
+        "triage": {
+          "status": "ok",
+          "message": "All 4 modalities present for Patient-002_week-047 (resolved paths). (Quality scoring not implemented yet \u2014 Phase 2.)",
+          "metrics": {
+            "quality_score": 1.0
+          },
+          "artifacts": {}
+        },
+        "registration": {
+          "status": "failed",
+          "message": "Patient-002_week-047: follow-up scan provided but registration backbone is not implemented yet \u2014 Phase 3.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "segmentation": {
+          "status": "failed",
+          "message": "segmentation: no trained model wired in yet. Train the baseline (scripts/train_baseline.sh) first, then implement inference here.",
+          "metrics": {},
+          "artifacts": {}
+        },
+        "verification": {
+          "status": "flagged",
+          "message": "Patient-002_week-047: registration failed upstream \u2014 flagging for retry (placeholder logic; not a real plausibility check yet).",
+          "metrics": {},
+          "artifacts": {}
+        }
+      }
+    }
+  ],
+  "growth": {
+    "status": "ok",
+    "message": "Patient-002: growth quantification is a stub \u2014 6 visits seen, 6 had a segmentation result (real or not) to read. No volumes computed yet (Phase 4/5).",
+    "metrics": {
+      "n_visits": 6,
+      "n_visits_with_segmentation": 6
+    }
+  }
+}

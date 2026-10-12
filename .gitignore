@@ -1,0 +1,21 @@
+# Env
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data & nnU-Net working dirs — never commit imaging data or trained weights to git
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+data/raw/
+data/BraTS*/
+*.nii.gz
+*.nii
+configs
+
+# OS / editor
+.DS_Store
+.vscode/
+*.swp
