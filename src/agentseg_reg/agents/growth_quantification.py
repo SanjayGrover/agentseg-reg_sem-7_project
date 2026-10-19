@@ -241,15 +241,14 @@ class GrowthQuantificationAgent(PatientAgent):
         else:
             wt_change_pct = 0.0
 
-        flat_metrics: dict[str, float | str] = {
+        flat_metrics: dict[str, float] = {
             "n_visits_with_data": float(len(timeline)),
             "baseline_wt_mm3":   baseline_wt,
             "final_wt_mm3":      final_wt,
             "wt_change_pct":     wt_change_pct,
-            "rano_final_visit":  rano_classes[-1],
         }
 
-        artifacts: dict[str, str] = {}
+        artifacts: dict[str, str] = {"rano_final_visit": rano_classes[-1]}
         if plot_path and Path(plot_path).exists():
             artifacts["volume_timeline_plot"] = plot_path
 

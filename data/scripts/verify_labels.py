@@ -107,6 +107,11 @@ def main() -> int:
             continue
         n_patients += 1
 
+        # Per-patient counter: reset for each patient so the "Checked" column
+        # shows this patient's own visit count, not a running cumulative total.
+        # n_visits_checked (module-level) keeps the global count for the summary.
+        patient_visits_checked = 0
+
         patient_unexpected: set[int] = set()
         patient_unexpected_visits: list[tuple[str, set[int]]] = []
         baseline_counts: tuple[int, int, int] | None = None
@@ -128,6 +133,7 @@ def main() -> int:
                 continue
 
             n_visits_checked += 1
+            patient_visits_checked += 1
             data = np.asarray(nib.load(str(seg_path)).dataobj)
 
             unique_labels = set(int(v) for v in np.unique(data))
@@ -154,7 +160,7 @@ def main() -> int:
         else:
             baseline_str = "N/A (baseline seg missing)"
 
-        print(f"{patient_id:<12} {len(visits):>6} {n_visits_checked:>7} "
+        print(f"{patient_id:<12} {len(visits):>6} {patient_visits_checked:>7} "
               f"{unexpected_str:<24} {baseline_str:<28}")
 
         # Per-visit breakdown for patients with non-standard labels.

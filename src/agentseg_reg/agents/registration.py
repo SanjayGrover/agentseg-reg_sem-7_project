@@ -180,12 +180,6 @@ class RegistrationAgent(Agent):
                     artifacts["registered_seg"] = str(seg_out_path)
                     break
 
-            # ── Update context modality paths to registered files ─────────────
-            ctx.followup_modalities = {
-                k: str(registered_dir / Path(v).name)
-                for k, v in ctx.followup_modalities.items()
-            }
-
             # ── Build metrics ─────────────────────────────────────────────────
             metrics = {
                 "jacobian_min": jacobian_min,
