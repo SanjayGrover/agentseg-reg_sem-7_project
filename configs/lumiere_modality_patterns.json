@@ -1,0 +1,18 @@
+{
+  "_comment": "Confirmed against the actual Kaggle mirror structure (rodschermitg/lumiere-dataset): files are plain .nii (not .nii.gz), nested under <lumiere_dir>/train/train/Patient-XXX/week-XXX[-N]/, already skull-stripped, with seg_mask.nii (tumor segmentation), brain_mask.nii and tissue_seg.nii (not tumor-relevant) alongside the four modalities. Edit this file, not build_lumiere_index.py, if you see anything build_lumiere_index.py still flags as unmatched.",
+
+  "modality_patterns": {
+    "seg": ["seg_mask"],
+    "t1c": ["t1c", "ct1", "t1_gd", "t1ce", "t1-ce"],
+    "t2": ["t2"],
+    "flair": ["flair"],
+    "t1": ["t1"]
+  },
+  "modality_check_order": ["seg", "t1c", "t2", "flair", "t1"],
+
+  "segmentation_folder_patterns": ["deepbratumia", "hd-glio", "hdglio"],
+
+  "visit_folder_patterns": ["week-", "week_", "visit-", "visit_", "ses-"],
+
+  "exclude_patterns": ["brain_mask", "tissue_seg", "readme", ".csv", ".json", ".txt"]
+}

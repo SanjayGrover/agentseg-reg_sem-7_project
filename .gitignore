@@ -13,7 +13,6 @@ data/raw/
 data/BraTS*/
 *.nii.gz
 *.nii
-configs
 
 # OS / editor
 .DS_Store
